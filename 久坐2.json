@@ -1,0 +1,11 @@
+{
+  "name": "久坐2",
+  "local_dir": "D:/vvfiles/mycode/jiuzuo2",
+  "remote_dir": "/jiuzuo",
+  "host": "43.160.195.63",
+  "user": "root",
+  "password": "Woaini11.",
+  "excludes": "flutter_app,jiuzuo_flutter_app",
+  "keep_tar": false,
+  "timestamp": "2025-10-18 00:40:33"
+}

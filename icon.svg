@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- 背景渐变 -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a472a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2d5a3d;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="rocketGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4ade80;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#22c55e;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="flameGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f59e0b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ef4444;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 圆角背景 -->
+  <rect width="256" height="256" rx="48" fill="url(#bgGrad)"/>
+  
+  <!-- SSH 终端窗口 -->
+  <rect x="40" y="60" width="176" height="120" rx="8" fill="#1f2937" opacity="0.8"/>
+  <circle cx="56" cy="76" r="4" fill="#ef4444"/>
+  <circle cx="72" cy="76" r="4" fill="#fbbf24"/>
+  <circle cx="88" cy="76" r="4" fill="#22c55e"/>
+  
+  <!-- 终端文本行 -->
+  <rect x="56" y="92" width="80" height="4" rx="2" fill="#4ade80" opacity="0.6"/>
+  <rect x="56" y="104" width="120" height="4" rx="2" fill="#4ade80" opacity="0.6"/>
+  <rect x="56" y="116" width="60" height="4" rx="2" fill="#4ade80" opacity="0.6"/>
+  <rect x="56" y="128" width="100" height="4" rx="2" fill="#4ade80" opacity="0.6"/>
+  <rect x="56" y="140" width="70" height="4" rx="2" fill="#4ade80" opacity="0.6"/>
+  <rect x="56" y="152" width="90" height="4" rx="2" fill="#4ade80" opacity="0.6"/>
+  <rect x="56" y="164" width="50" height="4" rx="2" fill="#22c55e"/>
+  
+  <!-- 火箭主体 -->
+  <g transform="translate(128, 128)">
+    <!-- 火箭身体 -->
+    <ellipse cx="0" cy="10" rx="24" ry="36" fill="url(#rocketGrad)"/>
+    
+    <!-- 火箭头部 -->
+    <path d="M 0,-26 L -24,10 L 24,10 Z" fill="#22c55e"/>
+    
+    <!-- 火箭窗口 -->
+    <circle cx="0" cy="0" r="10" fill="#1f2937" opacity="0.7"/>
+    <circle cx="0" cy="0" r="6" fill="#4ade80" opacity="0.5"/>
+    
+    <!-- 左翼 -->
+    <path d="M -24,30 L -40,50 L -24,46 Z" fill="#16a34a"/>
+    
+    <!-- 右翼 -->
+    <path d="M 24,30 L 40,50 L 24,46 Z" fill="#16a34a"/>
+    
+    <!-- 火焰 -->
+    <ellipse cx="-8" cy="50" rx="6" ry="16" fill="url(#flameGrad)" opacity="0.9"/>
+    <ellipse cx="0" cy="52" rx="8" ry="20" fill="url(#flameGrad)" opacity="0.9"/>
+    <ellipse cx="8" cy="50" rx="6" ry="16" fill="url(#flameGrad)" opacity="0.9"/>
+    
+    <!-- 火花 -->
+    <circle cx="-12" cy="68" r="3" fill="#fbbf24" opacity="0.8"/>
+    <circle cx="0" cy="72" r="2" fill="#fbbf24" opacity="0.8"/>
+    <circle cx="10" cy="70" r="2.5" fill="#fbbf24" opacity="0.8"/>
+  </g>
+  
+  <!-- 装饰性代码符号 -->
+  <text x="180" y="200" font-family="monospace" font-size="20" fill="#4ade80" opacity="0.4">&lt;/&gt;</text>
+  <text x="60" y="220" font-family="monospace" font-size="16" fill="#22c55e" opacity="0.4">SSH</text>
+</svg>
+
